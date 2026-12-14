@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าแรก | Portfolio - ณวรัน บุญเลิศ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>body{font-family:'Prompt',sans-serif}</style>
+</head>
+<body class="bg-gradient-to-b from-sky-50 via-white to-violet-50 text-slate-700 min-h-screen flex flex-col">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-sky-100">
+    <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="font-semibold text-violet-500 text-lg">ณวรัน Portfolio</a>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg bg-sky-100 text-sky-600" aria-label="เมนู">☰</button>
+      <ul id="menu" class="hidden md:flex gap-2 text-sm absolute md:static top-full left-0 right-0 bg-white md:bg-transparent flex-col md:flex-row p-4 md:p-0 shadow md:shadow-none">
+        <li><a href="index.html" class="block px-4 py-2 rounded-full bg-violet-200 text-violet-700 font-medium">หน้าแรก</a></li>
+        <li><a href="about.html" class="block px-4 py-2 rounded-full hover:bg-sky-100">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block px-4 py-2 rounded-full hover:bg-sky-100">ผลงาน</a></li>
+        <li><a href="activities.html" class="block px-4 py-2 rounded-full hover:bg-sky-100">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block px-4 py-2 rounded-full hover:bg-sky-100">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <!-- ================= HERO ================= -->
+    <section class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-block px-4 py-1 rounded-full bg-sky-100 text-sky-600 text-sm mb-4">Portfolio รอบ TCAS</span>
+        <h1 class="text-4xl md:text-5xl font-semibold text-slate-800 leading-tight">สวัสดีค่ะ<br>ฉัน <span class="text-violet-500">ณวรัน บุญเลิศ</span></h1>
+        <p class="mt-4 text-lg">นักเรียนชั้นมัธยมศึกษาปีที่ 5 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา แผนการเรียน IEP</p>
+        <p class="mt-1 text-sky-600 font-medium">เป้าหมาย: คณะเภสัชศาสตร์</p>
+        <p class="mt-4 text-slate-500">รักการเรียนรู้ ชอบแก้ปัญหาด้วยเทคโนโลยี และอยากสร้างสิ่งที่เป็นประโยชน์ต่อสังคม</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="projects.html" class="px-6 py-3 rounded-full bg-violet-400 text-white hover:bg-violet-500 transition shadow">ดูผลงานของฉัน</a>
+          <a href="contact.html" class="px-6 py-3 rounded-full bg-sky-200 text-sky-800 hover:bg-sky-300 transition">ติดต่อฉัน</a>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <div class="p-3 rounded-[2.5rem] bg-gradient-to-br from-sky-200 to-violet-200 shadow-xl">
+          <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+          <img src="Images/1000006017.jpg" alt="รูปโปรไฟล์นักเรียน" class="w-72 h-72 md:w-96 md:h-96 object-cover rounded-[2rem]">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ผลงานเด่น ================= -->
+    <section class="max-w-6xl mx-auto px-4 pb-20">
+      <h2 class="text-2xl font-semibold text-center text-slate-800">ผลงานเด่น</h2>
+      <p class="text-center text-slate-500 mt-1 mb-8">3 ผลงานที่ภูมิใจนำเสนอ</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition">
+          <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 1: images/highlight-1.jpg -->
+          <img src="Images/1000008620.jpg">
+          <div class="p-5">
+            <span class="text-xs px-3 py-1 rounded-full bg-sky-100 text-sky-600">วิชาการ</span>
+            <h3 class="mt-3 font-semibold text-slate-800">โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม</h3>
+            <p class="text-sm text-slate-500 mt-1">รางวัลชนะเลิศระดับภาค ปี 2568</p>
+          </div>
+        </article>
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition">
+          <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 2: images/highlight-2.jpg -->
+          <img src="Images/1000008922.jpg">
+          <div class="p-5">
+            <span class="text-xs px-3 py-1 rounded-full bg-violet-100 text-violet-600">เทคโนโลยี</span>
+            <h3 class="mt-3 font-semibold text-slate-800">แอปจัดการขยะในโรงเรียน</h3>
+            <p class="text-sm text-slate-500 mt-1">พัฒนาด้วย Flutter ใช้งานจริงในโรงเรียน</p>
+          </div>
+        </article>
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition">
+          <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 3: images/highlight-3.jpg -->
+          <img src="Images/1000009563.jpg">
+          <div class="p-5">
+            <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600">กิจกรรม</span>
+            <h3 class="mt-3 font-semibold text-slate-800">ค่ายอาสาสอนน้องชนบท</h3>
+            <p class="text-sm text-slate-500 mt-1">หัวหน้าฝ่ายวิชาการค่าย 120 ชั่วโมงจิตอาสา</p>
+          </div>
+        </article>
+      </div>
+      <div class="text-center mt-8"><a href="projects.html" class="text-violet-500 hover:underline">ดูผลงานทั้งหมด →</a></div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="bg-sky-100/70 border-t border-sky-200">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid md:grid-cols-3 gap-6 text-sm">
+      <div><p class="font-semibold text-violet-500">ณวรัน บุญเลิศ</p><p class="text-slate-500 mt-1">Student Portfolio สำหรับยื่นสมัครเรียนต่อมหาวิทยาลัย</p></div>
+      <div><p class="font-semibold">เมนู</p><p class="mt-1 space-x-3"><a href="index.html" class="hover:underline">หน้าแรก</a><a href="about.html" class="hover:underline">ประวัติ</a><a href="projects.html" class="hover:underline">ผลงาน</a><a href="activities.html" class="hover:underline">กิจกรรม</a><a href="contact.html" class="hover:underline">ติดต่อ</a></p></div>
+      <div><p class="font-semibold">ติดต่อ</p>
+        <p class="text-slate-500 mt-1">30471@tupr.ac.th· </p>
+        <p class="text-slate-500 mt-1">065-464-4719&nbsp;</p>
+      </div>
+    </div>
+    <p class="text-center text-xs text-slate-400 pb-4">© 2026 ณวรัน บุญเลิศ. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('menu').classList.toggle('hidden'));
+    // รูปแตก -> แสดงพื้นหลังพาสเทลแทน
+    const fb='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="100%" height="100%" fill="%23e0e7ff"/><text x="50%" y="50%" fill="%238b5cf6" font-size="28" text-anchor="middle">Image</text></svg>';
+    document.querySelectorAll('img').forEach(i=>{const f=()=>{i.onerror=null;i.src=fb};i.addEventListener('error',f);if(i.complete&&i.naturalWidth===0)f();});
+  </script>
+</body>
+</html>

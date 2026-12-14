@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | Portfolio - นภัสสร ใจดี</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>body{font-family:'Prompt',sans-serif}</style>
+</head>
+<body class="bg-gradient-to-b from-sky-50 via-white to-violet-50 text-slate-700 min-h-screen flex flex-col">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-sky-100">
+    <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="font-semibold text-violet-500 text-lg">✦ นภัสสร Portfolio</a>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg bg-sky-100 text-sky-600" aria-label="เมนู">☰</button>
+      <ul id="menu" class="hidden md:flex gap-2 text-sm absolute md:static top-full left-0 right-0 bg-white md:bg-transparent flex-col md:flex-row p-4 md:p-0 shadow md:shadow-none">
+        <li><a href="index.html" class="block px-4 py-2 rounded-full hover:bg-sky-100">หน้าแรก</a></li>
+        <li><a href="about.html" class="block px-4 py-2 rounded-full bg-violet-200 text-violet-700 font-medium">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block px-4 py-2 rounded-full hover:bg-sky-100">ผลงาน</a></li>
+        <li><a href="activities.html" class="block px-4 py-2 rounded-full hover:bg-sky-100">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block px-4 py-2 rounded-full hover:bg-sky-100">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-6xl mx-auto px-4 py-14 w-full">
+    <h1 class="text-3xl font-semibold text-slate-800 text-center">ประวัติส่วนตัว</h1>
+    <p class="text-center text-slate-500 mt-1 mb-10">รู้จักฉันให้มากขึ้น</p>
+
+    <section class="grid md:grid-cols-5 gap-8 items-start">
+      <div class="md:col-span-2">
+        <!-- เปลี่ยนเป็นรูปถ่ายของคุณ/รูปบรรยากาศการเรียน: images/about.jpg -->
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-3xl shadow-lg">
+      </div>
+      <div class="md:col-span-3 space-y-6">
+        <div class="bg-white rounded-3xl p-6 shadow">
+          <h2 class="font-semibold text-violet-500 mb-2">ข้อมูลส่วนตัว</h2>
+          <p>ชื่อ-นามสกุล: นภัสสร ใจดี (ชื่อเล่น: น้ำใส)</p>
+          <p>วันเกิด: 12 พฤษภาคม 2551 · อายุ 18 ปี</p>
+          <p class="text-slate-500 mt-2 text-sm">ฉันเป็นคนช่างสังเกต ชอบตั้งคำถามว่า "ทำไม" และ "ทำอย่างไรให้ดีกว่านี้" จึงสนใจการนำเทคโนโลยีมาแก้ปัญหาใกล้ตัว</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 shadow">
+          <h2 class="font-semibold text-violet-500 mb-3">ข้อมูลการศึกษา</h2>
+          <ul class="space-y-2 text-sm">
+            <li class="flex justify-between border-b border-sky-100 pb-2"><span>ม.4–ม.6 แผนวิทย์-คณิต โรงเรียนสาธิตวิทยา</span><span class="text-slate-500">2566 – ปัจจุบัน</span></li>
+            <li class="flex justify-between border-b border-sky-100 pb-2"><span>ม.1–ม.3 โรงเรียนสาธิตวิทยา</span><span class="text-slate-500">2563 – 2565</span></li>
+          </ul>
+          <div class="mt-4 inline-flex items-center gap-3 px-5 py-3 rounded-2xl bg-sky-100 text-sky-700">
+            <span class="text-sm">GPAX (ถึงภาคเรียนที่ 1 ม.6)</span><span class="text-2xl font-semibold">3.85</span>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 shadow">
+          <h2 class="font-semibold text-violet-500 mb-2">Statement of Purpose</h2>
+          <p class="text-sm leading-7 text-slate-600">ฉันเริ่มสนใจวิศวกรรมคอมพิวเตอร์จากการเขียนแอปจัดการขยะให้โรงเรียน ซึ่งทำให้เห็นว่าโค้ดเพียงไม่กี่บรรทัดสามารถเปลี่ยนพฤติกรรมของคนจำนวนมากได้ ฉันอยากต่อยอดความรู้ด้านอัลกอริทึม ระบบฝังตัว และปัญญาประดิษฐ์ เพื่อสร้างนวัตกรรมที่ช่วยแก้ปัญหาสิ่งแวดล้อมและการศึกษาในชุมชน และเชื่อว่าสภาพแวดล้อมของคณะจะช่วยให้ฉันเติบโตเป็นวิศวกรที่ตอบโจทย์สังคมได้อย่างแท้จริง</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="mt-14">
+      <h2 class="text-2xl font-semibold text-center text-slate-800 mb-6">ทักษะความสามารถ</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-white rounded-3xl p-5 text-center shadow hover:-translate-y-1 transition"><div class="text-4xl">💻</div><p class="font-medium mt-2">การเขียนโปรแกรม</p><p class="text-xs text-slate-500">Python, JavaScript, Dart</p></div>
+        <div class="bg-white rounded-3xl p-5 text-center shadow hover:-translate-y-1 transition"><div class="text-4xl">🔬</div><p class="font-medium mt-2">วิทยาศาสตร์</p><p class="text-xs text-slate-500">ทดลอง วิเคราะห์ข้อมูล</p></div>
+        <div class="bg-white rounded-3xl p-5 text-center shadow hover:-translate-y-1 transition"><div class="text-4xl">🎨</div><p class="font-medium mt-2">ออกแบบ</p><p class="text-xs text-slate-500">Figma, Canva</p></div>
+        <div class="bg-white rounded-3xl p-5 text-center shadow hover:-translate-y-1 transition"><div class="text-4xl">🗣️</div><p class="font-medium mt-2">ภาษาอังกฤษ</p><p class="text-xs text-slate-500">IELTS 6.5</p></div>
+        <div class="bg-white rounded-3xl p-5 text-center shadow hover:-translate-y-1 transition"><div class="text-4xl">🤝</div><p class="font-medium mt-2">ทำงานเป็นทีม</p><p class="text-xs text-slate-500">ภาวะผู้นำ</p></div>
+        <div class="bg-white rounded-3xl p-5 text-center shadow hover:-translate-y-1 transition"><div class="text-4xl">📊</div><p class="font-medium mt-2">คณิตศาสตร์</p><p class="text-xs text-slate-500">สถิติ แคลคูลัส</p></div>
+        <div class="bg-white rounded-3xl p-5 text-center shadow hover:-translate-y-1 transition"><div class="text-4xl">✍️</div><p class="font-medium mt-2">การนำเสนอ</p><p class="text-xs text-slate-500">พูดและเขียนรายงาน</p></div>
+        <div class="bg-white rounded-3xl p-5 text-center shadow hover:-translate-y-1 transition"><div class="text-4xl">💡</div><p class="font-medium mt-2">แก้ปัญหา</p><p class="text-xs text-slate-500">คิดเชิงระบบ</p></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="bg-sky-100/70 border-t border-sky-200">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid md:grid-cols-3 gap-6 text-sm">
+      <div><p class="font-semibold text-violet-500">นภัสสร ใจดี</p><p class="text-slate-500 mt-1">Student Portfolio สำหรับยื่นสมัครเรียนต่อมหาวิทยาลัย</p></div>
+      <div><p class="font-semibold">เมนู</p><p class="mt-1 space-x-3"><a href="index.html" class="hover:underline">หน้าแรก</a><a href="about.html" class="hover:underline">ประวัติ</a><a href="projects.html" class="hover:underline">ผลงาน</a><a href="activities.html" class="hover:underline">กิจกรรม</a><a href="contact.html" class="hover:underline">ติดต่อ</a></p></div>
+      <div><p class="font-semibold">ติดต่อ</p><p class="text-slate-500 mt-1">napatsorn@example.com · 081-234-5678</p></div>
+    </div>
+    <p class="text-center text-xs text-slate-400 pb-4">© 2026 นภัสสร ใจดี. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('menu').classList.toggle('hidden'));
+    const fb='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="100%" height="100%" fill="%23e0e7ff"/><text x="50%" y="50%" fill="%238b5cf6" font-size="28" text-anchor="middle">Image</text></svg>';
+    document.querySelectorAll('img').forEach(i=>{const f=()=>{i.onerror=null;i.src=fb};i.addEventListener('error',f);if(i.complete&&i.naturalWidth===0)f();});
+  </script>
+</body>
+</html>
